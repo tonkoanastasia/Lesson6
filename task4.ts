@@ -5,7 +5,8 @@ const counter = {
   user: { name: "", age: 0 },
 
   fill() {
-    // ваш код
+    this.user.name = "Настя";
+    this.user.age = 24;
   },
 
   log() {
@@ -14,6 +15,6 @@ const counter = {
 };
 
 const fill = counter.fill;
-fill();
+counter.fill();
 
 counter.log();
